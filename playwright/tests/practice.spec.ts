@@ -1,3 +1,5 @@
+//multiple step se test cases likhne ka code 
+
 import {test, expect, Locator} from '@playwright/test';
  test('launch the website', async({page})=>{
     await page.goto('https://www.saucedemo.com/');
